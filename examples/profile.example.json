@@ -1,0 +1,60 @@
+{
+  "name": "Sample Candidate",
+  "headline": "CS student building agentic AI tools",
+  "roles": [
+    "ai engineer",
+    "backend engineer",
+    "ml engineer"
+  ],
+  "skills": [
+    "python",
+    "llm",
+    "agents",
+    "sqlite",
+    "docker",
+    "testing",
+    "web scraping"
+  ],
+  "seniority": "junior",
+  "locations": [
+    "karachi",
+    "remote"
+  ],
+  "dealbreakers": [
+    "unpaid",
+    "commission only",
+    "equity only"
+  ],
+  "portfolio_url": "https://github.com/example",
+  "projects": [
+    {
+      "name": "agent-guard",
+      "summary": "a guarded tool-using agent loop with step and token caps, tool timeouts and a JSONL trace",
+      "keywords": [
+        "agent",
+        "tool",
+        "guardrail",
+        "trace"
+      ]
+    },
+    {
+      "name": "schema-extract",
+      "summary": "schema-validated JSON extraction with a repair loop",
+      "keywords": [
+        "extraction",
+        "json",
+        "schema",
+        "validation"
+      ]
+    },
+    {
+      "name": "llm-note",
+      "summary": "a resilient LLM client with retries and provider fallback",
+      "keywords": [
+        "llm",
+        "retry",
+        "fallback"
+      ]
+    }
+  ]
+}

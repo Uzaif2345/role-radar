@@ -1,0 +1,3 @@
+id,source,sender,company,title,text,received_at
+opp-csv-1,email,Hiring Team,Northwind,Python Backend Engineer,"We need a Python backend engineer with SQLite and Docker experience. Remote role, friendly to junior profiles.",2026-12-28
+opp-csv-2,email,Recruiting,AdWorks,Senior Marketing Manager,"Lead our marketing campaigns. 10+ years required. Unpaid trial period.",2026-12-22
